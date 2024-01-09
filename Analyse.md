@@ -105,3 +105,13 @@ Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design va
 * The Padellers
 * Dynamo Retail Group
 * Weltevree
+
+## Links
+[1. De website van Enrise](https://enrise.com/
+)
+[2. De huisstijl van Enrise](https://enrise.com/branding/
+)
+[3. Overzicht van de Whitepapers van Enrise](https://enrise.com/whitepapers-downloads/
+)
+[4. Voorbeeld van een 'Whitepaper Download'](https://info.enrise.com/how-to-discovery-phase
+)
