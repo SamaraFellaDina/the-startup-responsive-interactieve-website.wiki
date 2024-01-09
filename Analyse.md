@@ -93,6 +93,7 @@ Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design va
 
 ## Oplevering
 ### Beschrijf exact wat er wordt geleverd (product/dienst)
+Er wordt een website aangeleverd waarbij je een whitepaper kan downloaden d.m.v het invullen van een een formulier, waarna je alle data in je e-mail ontvangt. 
 ### Welke tone of voice hanteer je? 
 ### Is er een huisstijl?
 
