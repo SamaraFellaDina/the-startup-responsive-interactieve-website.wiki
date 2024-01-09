@@ -7,9 +7,12 @@ Natuurlijk moet er gekeken worden naar de gegevens van de opdrachtgever
 * Website: https://enrise.com/
 * Locatie: Euroweg 20, 3825 HD Amersfoort
 
+***
+
 * Voor- en Achternaam van contactpersoon: Athur Geel
 * Mailadres van contactpersoon: ageel@enrise.com
 
+***
 
 * Datum aanvraag: 08-01-24 om 14:00
 * Datum oplevering: 25-01-24 om 14:00
