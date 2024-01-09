@@ -45,8 +45,7 @@ Dit zijn keuzegidsen/handboeken die je kan downloaden door middel van een formul
 
 ![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/f79e9d5b-c3b6-4cca-8ee4-395a1fac4519)
 
-
-
+De pagina waarin de whitepapers kan aanvragen d.m.v een formulier in te vullen, is gebouwd in een ander systeem. Het design is niet goed afgewerkt in vergelijking met de "echte" site.
 
 
 
