@@ -11,6 +11,7 @@ Natuurlijk moet er gekeken worden naar de gegevens van de opdrachtgever
 
 * Voor- en Achternaam van contactpersoon: Athur Geel
 * Mailadres van contactpersoon: ageel@enrise.com
+* bereikbaar op maandag t/m donderdag
 
 ***
 
@@ -96,16 +97,39 @@ Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design va
 ### Is er een huisstijl?
 
 ## Randvoorwaarden
-### Wat hoort niet bij de oplevering?
+* Wat hoort niet bij de oplevering?
+  * schetsen
+  * Testen
+  * verslagen
+ 
+* Wat is de planning van het project?
+  * Bij het maken van dit project hoort natuurlijk deze briefing, om zo een duidelijk overzicht te krijgen van de brieven en om te checken of ik deze opdracht goed heb begrepen. 
+  * Waarna is het de bedoeling is om te analyseren wat de huisstijl is en schetsen te maken van het ontwerp
+  * Na te verduidelijken wat het ontwerp is, wordt er gecodedeerd. 
+  * Hierna wordt er getest of het ontwerp goed is door middel van testen met personen maar ook de toegankelijk te testen van de site. 
+ 
 
-### Wat is de planning van het project?
-### Wat is noodzakelijk om te kunnen starten met de opdracht?
-### Welke teamleden moet je aanstellen?
-Wat is het budget en is er voldoende budget?
-### Kan een urenverantwoording bijhouden. 130 p/u.
-### Welke systemen, technieken of expertise zijn nodig?
-### Welke specificaties en eisen stelt het bedrijf aan de oplevering?
-### Zijn er obstakels denkbaar die extern liggen?
+* Wat is noodzakelijk om te kunnen starten met de opdracht?
+  * Onderzoeken
+  * schetsen
+  * bouwen
+  * testen
+* Wat is het budget en is er voldoende budget?
+  * Er is geen budget voor dit project, maar ik kan een urenverantwoording bijhouden. 80 p/u.  
+* Welke systemen, technieken of expertise zijn nodig?
+  * flexboxes/grids & `@mediaquery`
+  * alt teksten
+  * formulieren
+* Welke specificaties en eisen stelt het bedrijf aan de oplevering?
+  * een redesign
+  * responsiveness 
+  * toegankelijkheid
+  * aansluiting tot de huisstijl 
+  
+* Zijn er obstakels denkbaar die extern liggen?
+  * Er zijn bepaalde technieken die bij Enrise worden gebruikt waar ik niet bekend mee ben 
+    * Wat is bijvoorbeeld `--tw-content`
+
 
 ## Gebruikers van het eindresultaat
 ## Relatie met andere projecten
