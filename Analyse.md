@@ -132,6 +132,13 @@ Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design va
 
 
 ## Gebruikers van het eindresultaat
+* Voor wie is de website bedoeld?
+* Wie is je doelgroep?
+* Wat willen zij bereiken?
+* Waarom tonen zij bepaald gedrag?
+* Waarop baseren zij hun keuzes?
+* Hoe denken zij over het gebruik van het product of dienst?
+
 ## Relatie met andere projecten
 [Hier kan je alle cases vinden](https://enrise.com/cases/)
 
