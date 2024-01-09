@@ -91,7 +91,22 @@ Door dit helder te omschrijven, kun je meedenken of deze doelstelling voldoende 
 Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design van ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.) wordt er voor gezorgt dat design meer past bij de "echte" website. Met doelstelling van Enrise zorgt het proces voor meer herkenbaar merk. Dit kan er voor zorgen dat de eindgebruiker zich meer uitgenodigd voelt op de acties uit te voeren op deze pagina, omdat de pagina beter aansluit op de huisstijl van Enrise. Door het een goed aansluitend ontwerp te geven nodigt het de eindgebruiker meer uit en trekt de eindgebruikers niks in twijfel. Daarnaast is het belangrijk dat er wordt gekeken naar de toegankelijkheid om niemand uit te sluiten. 
 
 ## Oplevering
+### Beschrijf exact wat er wordt geleverd (product/dienst)
+### Welke tone of voice hanteer je? 
+### Is er een huisstijl?
+
 ## Randvoorwaarden
+### Wat hoort niet bij de oplevering?
+
+### Wat is de planning van het project?
+### Wat is noodzakelijk om te kunnen starten met de opdracht?
+### Welke teamleden moet je aanstellen?
+Wat is het budget en is er voldoende budget?
+### Kan een urenverantwoording bijhouden. 130 p/u.
+### Welke systemen, technieken of expertise zijn nodig?
+### Welke specificaties en eisen stelt het bedrijf aan de oplevering?
+### Zijn er obstakels denkbaar die extern liggen?
+
 ## Gebruikers van het eindresultaat
 ## Relatie met andere projecten
 [Hier kan je alle cases vinden](https://enrise.com/cases/)
