@@ -53,6 +53,8 @@ De pagina waarin de whitepapers kan aanvragen d.m.v een formulier in te vullen, 
 ### Wat is het doel?
 Enrise wilt een redesign op hun huidige [whitepaper](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.) pagina om zo de huisstijl goed in één lijn te houden. 
 
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/b435171c-7fd0-44bc-8dd1-9d60cbededd0)
+
 * Ontwerp en implenmenteer
   * Er moet een verbeterde en responsive versie komen van de  ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.), deze moet naadloos aansluiten op de huidige Enrise site. 
     * Het is daarom handig om ook de huisstijl goed te analyseren, om zo aan het doel te kunnen voldoen. 
@@ -76,6 +78,9 @@ Je ontwerpt en implenmenteert een responsive en redesign voor de ["whitepaper do
 
 
 ## Aanleiding
+* Wat is de reden dat de opdracht wordt ingediend en waarom op dit moment?
+* Waarom doen we dit?
+
 ## Doelstelling
 ## Oplevering
 ## Randvoorwaarden
