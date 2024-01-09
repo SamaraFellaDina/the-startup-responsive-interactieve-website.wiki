@@ -16,7 +16,7 @@ Natuurlijk moet er gekeken worden naar de gegevens van de opdrachtgever
 
 ## Achtergrondinformatie
 ### Wie is de opdrachtgever?
-Enrise is een bedrijf wat complexere mediaoplossingen maakt op het gebied van web. Bij het maken van deze producten spelen zij zowel een frontend als een backend rol om de klant te helpen met verschillende mediauitingen. Zij maken dan niet simpele websites, maar kijken naar complexe IT-vraagstukken waarbij ook een onderzoek proces aan voorafgaat. Zo kan je op kantoor zien dat er aan verschillende opdrachten worden gewerkt en zelfs worden getest op functionaliteit en uiting. Bij Enrise wordt er echt duidelijk gemaakt dat er samen met haar klanten diepgaand wordt gekeken naar een oplossing. Er wordt er goed aan de verwachtingen van de klant gehouden. Enrise vind het heel erg belangrijk dat de klant betrokkenheid en verantwoordelijkheid toont voor de genoemde doelen van de klant. 
+Enrise is een bedrijf wat complexere (web)applicaties maakt. Bij het maken van deze producten spelen zij zowel een frontend als een backend rol om de klant te helpen met verschillende (web)applicaties. Zij maken dan niet simpele websites, maar kijken naar complexe IT-vraagstukken waarbij ook een onderzoek proces aan voorafgaat. Zo kan je op kantoor zien dat er aan verschillende opdrachten worden gewerkt en zelfs worden getest op functionaliteit en uiting. Bij Enrise wordt er echt duidelijk gemaakt dat er samen met haar klanten diepgaand wordt gekeken naar een oplossing. Er wordt er goed aan de verwachtingen van de klant gehouden. Enrise vind het heel erg belangrijk dat de klant betrokkenheid en verantwoordelijkheid toont voor de genoemde doelen van de klant. 
 
 Het bedrijf bestaat 20 jaar inmiddels en heeft een prachtig kantoor in Amesfoort.
 
@@ -29,14 +29,27 @@ Er zijn verschillende punten die worden genoemd door Enrise die mij erg opvallen
 
 * **Autonomie**: Enrise vertelt zelf dat er geen hierarchie aanwezig is op het kantoor, waardoor er geen sprake is van managers of directie. Zelf heb ik ook hun kantoor gezien en daarbij merk je ook een goede sfeer waarbij iedereen goed met elkaar omgaat. Je ziet dat mensen elkaar opzoeken en daardoor ook in gesprek blijven over bepaalde vraagstukken. 
 
-
 * **Onafhankelijkheid**: Enrise vertelt dat een open-source bedrijf is die niet beperkt wilt worden. Zij willen bepaalde finaciele kosten voorkoken als tegemoetkomingen en kick-back fees. Een open-source bedrijf is iets wat je tegenwoordig vaak niet ziet. 
 
 * **Complexiteit**: Enrise heeft een goede capaciteit waarbij er naar veel grotere producten kan worden gekeken. Er zijn namelijk frontenders, backenders en full-stack developers aanwezig in dit bedrijf die naast het ontwerpen ook verdiepende vragen naar elkaar en de klanten stellen. Er wordt al erg snel duidelijk dat Enrise houdt van een uitdaging en daar ook graag een oplossing voor vindt. 
 
-
+### Wat voor opdrachten hebben zij mee te maken?
 
 ## Opdrachtomschrijving
+### Wat is de opdracht?
+Enrise houdt zich met verschillende dingen bezig. Natuurlijk van het maken en realiseren van (web)applicaties. Maar ook bij het maken van een podcast, webinars, nieuwsbrief en whitepapers die zijn gericht op de klant die zich daar in interesseert. Zij hebben een pagina waar je de gehele [kennisbank](https://enrise.com/kennisbank/) waar je dit allemaal kan terugvinden. In de kennisbank kan je een pagina vinden genaamd [https://enrise.com/whitepapers-downloads/](whitepapers).
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/5c0f6736-4e40-4ccd-902d-fee9ee466597)
+
+Dit zijn keuzegidsen/handboeken die je kan downloaden door middel van een formulier in te vullen en het te ontvangen in je mail. 
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/f79e9d5b-c3b6-4cca-8ee4-395a1fac4519)
+
+
+
+
+
+
 ## Aanleiding
 ## Doelstelling
 ## Oplevering
