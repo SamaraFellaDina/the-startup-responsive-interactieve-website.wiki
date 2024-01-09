@@ -25,14 +25,14 @@ Het bedrijf bestaat 20 jaar inmiddels en heeft een prachtig kantoor in Amesfoort
 ### Wat zijn unique selling points van het bedrijf?
 Er zijn verschillende punten die worden genoemd door Enrise die mij erg opvallen als goede unieke selling points voor een bedrijf. 
 
-* Betrokkenheid: Naast dat Enrise vermeldt dat de klant een stevige commitment moet hebben voor eigen doelen, merk je aan het bedrijf dat ze ook erg diepgaand met haar klanten in gesprek gaan over het product. De klant heeft er vaak een bepaalde visie op die in werkelijkheid niet helemaal klopt. Enrise zorgt ervoor dat er een helder plan is van aanpak door samen te kijken naar de idealen.
+* **Betrokkenheid**: Naast dat Enrise vermeldt dat de klant een stevige commitment moet hebben voor eigen doelen, merk je aan het bedrijf dat ze ook erg diepgaand met haar klanten in gesprek gaan over het product. De klant heeft er vaak een bepaalde visie op die in werkelijkheid niet helemaal klopt. Enrise zorgt ervoor dat er een helder plan is van aanpak door samen te kijken naar de idealen.
 
-* Autonomie: Enrise vertelt zelf dat er geen hierarchie aanwezig is op het kantoor, waardoor er geen sprake is van managers of directie. Zelf heb ik ook hun kantoor gezien en daarbij merk je ook een goede sfeer waarbij iedereen goed met elkaar omgaat. Je ziet dat mensen elkaar opzoeken en daardoor ook in gesprek blijven over bepaalde vraagstukken. 
+* **Autonomie**: Enrise vertelt zelf dat er geen hierarchie aanwezig is op het kantoor, waardoor er geen sprake is van managers of directie. Zelf heb ik ook hun kantoor gezien en daarbij merk je ook een goede sfeer waarbij iedereen goed met elkaar omgaat. Je ziet dat mensen elkaar opzoeken en daardoor ook in gesprek blijven over bepaalde vraagstukken. 
 
 
-* Onafhankelijkheid: Enrise vertelt dat een open-source bedrijf is die niet beperkt wilt worden. Zij willen bepaalde finaciele kosten voorkoken als tegemoetkomingen en kick-back fees. Een open-source bedrijf is iets wat je tegenwoordig vaak niet ziet. 
+* **Onafhankelijkheid**: Enrise vertelt dat een open-source bedrijf is die niet beperkt wilt worden. Zij willen bepaalde finaciele kosten voorkoken als tegemoetkomingen en kick-back fees. Een open-source bedrijf is iets wat je tegenwoordig vaak niet ziet. 
 
-* Complexiteit: Enrise heeft een goede capaciteit waarbij er naar veel grotere producten kan worden gekeken. Er zijn namelijk frontenders, backenders en full-stack developers aanwezig in dit bedrijf die naast het ontwerpen ook verdiepende vragen naar elkaar en de klanten stellen. Er wordt al erg snel duidelijk dat Enrise houdt van een uitdaging en daar ook graag een oplossing voor vindt. 
+* **Complexiteit**: Enrise heeft een goede capaciteit waarbij er naar veel grotere producten kan worden gekeken. Er zijn namelijk frontenders, backenders en full-stack developers aanwezig in dit bedrijf die naast het ontwerpen ook verdiepende vragen naar elkaar en de klanten stellen. Er wordt al erg snel duidelijk dat Enrise houdt van een uitdaging en daar ook graag een oplossing voor vindt. 
 
 
 
