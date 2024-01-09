@@ -53,15 +53,20 @@ Enrise wilt een redesign op hun huidige [whitepaper](https://info.enrise.com/eco
 * Ontwerp en implenmenteer
   * Er moet een verbeterde en responsive versie komen van de "whitepaper download" pagina, deze moet naadloos aansluiten op de huidige Enrise site. 
     * Het is daarom handig om ook de huisstijl goed te analyseren, om zo aan het doel te kunnen voldoen. 
-  * Onderzoeken van de huiige "whitepaper download" pagina. 
-    * Waarom past het niet goed bij de huisstijl?
-    * Is het toegankelijk?
-      * Wcag audit
-      * Lighthouse
-      * Handmatige test
-    * User test
-    * Wat kan er anders?
-    * Zijn er tekortkomingen?
+* Onderzoeken van de huiige "whitepaper download" pagina. 
+  * Waarom past het niet goed bij de huisstijl?
+  * Is het toegankelijk?
+    * Wcag audit
+    * Lighthouse
+    * Handmatige test
+  * User test
+  * Wat kan er anders?
+  * Zijn er tekortkomingen?
+* responsiveness
+  * Zorg dat het geschikt is voor een optimale gebruikerservaring op verschillende apparaten
+    * Smartphone
+    * tablet
+    * desktop
 
 
 
