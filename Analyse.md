@@ -87,7 +87,8 @@ Elk bedrijf hanteert doelstellingen. Afhankelijk van de grootte van het bedrijf 
 
 Door dit helder te omschrijven, kun je meedenken of deze doelstelling voldoende aansluit bij de opdrachtomschrijving en het achterliggende probleem vice versa.
 
-
+### Wat is de doelstelling?
+Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design van ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.) wordt er voor gezorgt dat design meer past bij de "echte" website. Met doelstelling van Enrise zorgt het proces voor meer herkenbaar merk. Dit kan er voor zorgen dat de eindgebruiker zich meer uitgenodigd voelt op de acties uit te voeren op deze pagina, omdat de pagina beter aansluit op de huisstijl van Enrise. Door het een goed aansluitend ontwerp te geven nodigt het de eindgebruiker meer uit en trekt de eindgebruikers niks in twijfel. Daarnaast is het belangrijk dat er wordt gekeken naar de toegankelijkheid om niemand uit te sluiten. 
 
 ## Oplevering
 ## Randvoorwaarden
