@@ -96,6 +96,28 @@ Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design va
 Er wordt een website aangeleverd waarbij je een whitepaper kan downloaden d.m.v het invullen van een een formulier, waarna je alle data in je e-mail ontvangt. 
 ### Welke tone of voice hanteer je? 
 ### Is er een huisstijl?
+#### Logo
+**Primaire logo**
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a6d095af-2d0e-476e-9f89-e952ae92c225)
+
+**Secundaire Logo's**
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a7c557c2-c441-439b-90f6-e34c2842f137)
+
+#### Typografie
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/e3a6bc4e-757e-4876-ab1f-eb910fa46cf8)
+
+
+#### Submarks
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/90324e62-b339-4492-8a45-7090a085cc73)
+
+#### Kleurenpallet
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/96905d5e-c97c-4e0b-9abb-659de20b5421)
+
 
 ## Randvoorwaarden
 * Wat hoort niet bij de oplevering?
