@@ -53,7 +53,7 @@ Enrise wilt een redesign op hun huidige [whitepaper](https://info.enrise.com/eco
 * Ontwerp en implenmenteer
   * Er moet een verbeterde en responsive versie komen van de  ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.), deze moet naadloos aansluiten op de huidige Enrise site. 
     * Het is daarom handig om ook de huisstijl goed te analyseren, om zo aan het doel te kunnen voldoen. 
-* Onderzoeken van de huidige "whitepaper download" pagina. 
+* Onderzoeken van de huidige  ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.). 
   * Waarom past het niet goed bij de huisstijl?
   * Is het toegankelijk?
     * Wcag audit
@@ -69,7 +69,7 @@ Enrise wilt een redesign op hun huidige [whitepaper](https://info.enrise.com/eco
     * desktop
 
 #### Samenvatting
-Je ontwerpt en implenmenteert een responsive en redesign voor de ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.)
+Je ontwerpt en implenmenteert een responsive en redesign voor de ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.), waarbij de huisstijl van Enrise goed naar voren komt. Daarnaast moeten bij het oude design tekortkomingen worden geidentificeerd en een oplossingen gerealiseert worden bij het redesign.
 
 
 ## Aanleiding
