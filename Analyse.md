@@ -95,6 +95,8 @@ Door middel van het ontwerp, verdiepen en implenmenteren van een nieuw design va
 ### Beschrijf exact wat er wordt geleverd (product/dienst)
 Er wordt een website aangeleverd waarbij je een whitepaper kan downloaden d.m.v het invullen van een een formulier, waarna je alle data in je e-mail ontvangt. 
 ### Welke tone of voice hanteer je? 
+Bij deze opdracht is het belangrijk om juist aan de huisstijl van Enrise te houden. Daarom is het naast alleen naar de huisstijl te kijken, ook naar de manier te kijken hoe alles wordt toegepast. Daarom lijkt het een goed plan om een brand guide te analyseren om het gedrag van de huisstijl goed te begrijpen. 
+
 ### Is er een huisstijl?
 #### Logo
 **Primaire logo**
