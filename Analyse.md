@@ -36,8 +36,6 @@ Er zijn verschillende punten die worden genoemd door Enrise die mij erg opvallen
 
 * **Complexiteit**: Enrise heeft een goede capaciteit waarbij er naar veel grotere producten kan worden gekeken. Er zijn namelijk frontenders, backenders en full-stack developers aanwezig in dit bedrijf die naast het ontwerpen ook verdiepende vragen naar elkaar en de klanten stellen. Er wordt al erg snel duidelijk dat Enrise houdt van een uitdaging en daar ook graag een oplossing voor vindt. 
 
-### Wat voor opdrachten hebben zij mee te maken?
-
 ## Opdrachtomschrijving
 ### Wat is de opdracht?
 Enrise houdt zich met verschillende dingen bezig. Natuurlijk van het maken en realiseren van (web)applicaties. Maar ook bij het maken van een podcast, webinars, nieuwsbrief en whitepapers die zijn gericht op de klant die zich daar in interesseert. Zij hebben een pagina waar je de gehele [kennisbank](https://enrise.com/kennisbank/) waar je dit allemaal kan terugvinden. In de kennisbank kan je een pagina vinden genaamd [https://enrise.com/whitepapers-downloads/](whitepapers).
@@ -85,6 +83,12 @@ Ter aanleiding van opdracht van de HVA naar Enrise, werd een mogelijkheid gezien
 Om Enrise te helpen tot haar doelen te komen. Zij wilt graag een redesign en dat er gekeken wordt naar tekortkomgen van deze pagina. Deze moeten grondig geonderzocht worden en uiteindelijk worden gepresenteert aan Enrise, om zo te kunnen helpen meedenken aan een redesign voor de  ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.).
 
 ## Doelstelling
+Elk bedrijf hanteert doelstellingen. Afhankelijk van de grootte van het bedrijf kan het gaan om een doelstelling van het bedrijf, de afdeling of een persoonlijke doelstelling van jou contactpersoon. 
+
+Door dit helder te omschrijven, kun je meedenken of deze doelstelling voldoende aansluit bij de opdrachtomschrijving en het achterliggende probleem vice versa.
+
+
+
 ## Oplevering
 ## Randvoorwaarden
 ## Gebruikers van het eindresultaat
