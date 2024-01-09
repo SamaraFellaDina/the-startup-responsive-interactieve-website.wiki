@@ -82,10 +82,21 @@ Je ontwerpt en implenmenteert een responsive en redesign voor de ["whitepaper do
 Ter aanleiding van opdracht van de HVA naar Enrise, werd een mogelijkheid gezien om meer te verdiepen op deze pagina d.m.v het inzicht en uitwerking van studenten. 
 
 ### Waarom doen we dit?
-Om Enrise te helpen tot haar doelen te komen. Zij wilt graag een redesign en dat er gekeken wordt naar tekortkomgen van deze pagina. Deze moeten grondig geonderzocht worden en uiteindelijk worden gepresenteert aan Enrise, om zo te kunnen helpen meedenken aan een redesign voor de  ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.)
+Om Enrise te helpen tot haar doelen te komen. Zij wilt graag een redesign en dat er gekeken wordt naar tekortkomgen van deze pagina. Deze moeten grondig geonderzocht worden en uiteindelijk worden gepresenteert aan Enrise, om zo te kunnen helpen meedenken aan een redesign voor de  ["whitepaper download" pagina](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.).
 
 ## Doelstelling
 ## Oplevering
 ## Randvoorwaarden
 ## Gebruikers van het eindresultaat
 ## Relatie met andere projecten
+[Hier kan je alle cases vinden](https://enrise.com/cases/)
+
+* Simpel - Webpagina
+* PitmasterX
+* Muziekschool Amersfoort 
+* App als innovatief Zwitsers zakmes voor Kandersteg International Scout Centre
+* Bakken.nl is hét inspiratieplatform voor iedere thuisbakker
+* Voor FIGO (voorheen Petplan) creëerden we een nieuwe schaalbare, veilige en stabiele API tussenlaag tussen website en back-office
+* The Padellers
+* Dynamo Retail Group
+* Weltevree
