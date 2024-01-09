@@ -47,6 +47,23 @@ Dit zijn keuzegidsen/handboeken die je kan downloaden door middel van een formul
 
 De pagina waarin de whitepapers kan aanvragen d.m.v een formulier in te vullen, is gebouwd in een ander systeem. Het design is niet goed afgewerkt in vergelijking met de "echte" site.
 
+### Wat is het doel?
+Enrise wilt een redesign op hun huidige [whitepaper](https://info.enrise.com/ecommerce-keuzegids?_gl=1*neqwzy*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDc5NDE0NC4yLjEuMTcwNDc5NjAxNC42MC4wLjA.) pagina om zo de huisstijl goed in één lijn te houden. 
+
+* Ontwerp en implenmenteer
+  * Er moet een verbeterde en responsive versie komen van de "whitepaper download" pagina, deze moet naadloos aansluiten op de huidige Enrise site. 
+    * Het is daarom handig om ook de huisstijl goed te analyseren, om zo aan het doel te kunnen voldoen. 
+  * Onderzoeken van de huiige "whitepaper download" pagina. 
+    * Waarom past het niet goed bij de huisstijl?
+    * Is het toegankelijk?
+      * Wcag audit
+      * Lighthouse
+      * Handmatige test
+    * User test
+    * Wat kan er anders?
+    * Zijn er tekortkomingen?
+
+
 
 
 ## Aanleiding
