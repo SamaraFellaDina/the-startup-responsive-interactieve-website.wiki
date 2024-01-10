@@ -200,3 +200,9 @@ Bij deze opdracht is het belangrijk om juist aan de huisstijl van Enrise te houd
  )
 4. [Voorbeeld van een 'Whitepaper Download'](https://info.enrise.com/how-to-discovery-phase
  )
+
+
+## Mindmap
+Na allerlei informatie te hebben geanalyseerd, heb ik ook een mindmap gemaakt.
+
+![Untitled_Artwork 10](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/b2752403-50c1-4dc4-a522-663a1ca9879b)
