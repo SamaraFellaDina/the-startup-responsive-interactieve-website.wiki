@@ -158,11 +158,25 @@ Bij deze opdracht is het belangrijk om juist aan de huisstijl van Enrise te houd
 
 ## Gebruikers van het eindresultaat
 * Voor wie is de website bedoeld?
+  * Voor mensen die geinteresseert zijn in een samenwerking met Enrise
+  * Voor mensen die meer willen verdiepen in de huidige technologie, d.m.v. gebruik te maken van de kennisbank
+  * Voor mensen die zich willen orienteren over de stof, moderne technologie
+  * Mensen die zoeken naar tips, advies of informatie wat betreft de huidige IT-technologie
 * Wie is je doelgroep?
+  * De doelgroep is mensen die interesse tonen in (complexe) IT-applicaties en daarin enige kennis hebben, of graag naar antwoorden zoeken. 
+  * Daarnaast is er ook een doelgroep die een samenwerking zoekt met een bedrijf die (web)applicaties kunnen ontwikkelen op een complexer niveau. 
 * Wat willen zij bereiken?
+  * Zij willen een egaal ontwerp kunnen bereiken, waar door de huisstijl erg strak is en geen oneigheid ontstaat. 
+  * Dit zorgt ervoor dat de presentatie van het merk "Enrise" op een professionele manier wordt gepresenteerd.
 * Waarom tonen zij bepaald gedrag?
+  * Om zo een bepaalde impressie te geven aan de eindgebruiken en de juiste doelgroep aan te spreken
+  * Hun gedrag te presenteren. Dingen als proffecioneel, betrokken. 
+      * De kleur geel staat bijvoorbeeld voor vriendelijk & blij, wat door middel van de vormgeving al een snelle impressie kan geven aan de eindgebruiker. 
 * Waarop baseren zij hun keuzes?
+  * Op hun waarden. Er werd al snel aangegeven dat Enrise een complex en autonomisch bedrijf is. Zij laten hierbij een onafhankelijkheid zien aan de gebruiker.
 * Hoe denken zij over het gebruik van het product of dienst?
+  * Zij willen gebruikers meer inzicht en informatie geven over de huidige en moderne technologie door middel van verschillende punten aan te richten. Zo worden er onderwerpen besproken als API-management, E-commerce en digitale strategie. 
+  * Zij willen de gebruiker informeren door middel van een downloadlink in de mail, waar de gebruiker uiteindelijk meer informatie krijgt over de netgenoemde onderwerpen. 
 
 ## Relatie met andere projecten
 [Hier kan je alle cases vinden](https://enrise.com/cases/)
