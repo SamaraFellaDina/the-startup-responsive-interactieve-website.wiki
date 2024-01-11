@@ -11,6 +11,10 @@ Voor Enrise moet er dus een pagina opniew moeten ontworpen die goed bij de huiss
 
 ![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/7b15017b-33e3-4644-9a5b-8082db7501af)
 
+* Verschil in: 
+  * Typografie
+  * Kleurgebruik
+
 
 # Mobile first
 Tijdens het bouwen van een ontwerp kan je verschillende manieren gebruiken om een ontwerp goed te organiseren. 
