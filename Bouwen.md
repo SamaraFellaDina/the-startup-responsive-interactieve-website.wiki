@@ -154,4 +154,5 @@ main {
 
 
 ## Gerbuik een media-query voor een breakpoint
+Nu is het belangrijk om een `@media-query` in te voegen aan de code. 
 
