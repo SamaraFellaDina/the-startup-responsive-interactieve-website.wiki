@@ -22,3 +22,11 @@ Waardoor het ontwerp er eerst zo uit zag:
 ![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/0c5ccd95-882c-4d77-8112-8e2d1a6af46b)
 
 ## Style eerst een one-colomn-layout in de huisstijl
+### Wat is belangrijk om in te voegen voor het maken van de huisstijl?
+* Kleuren importeren
+*   Deze in de `root` plaatsen. 
+* Eventuele andere content plaatsen
+*   foto's 
+*   fonts
+*   logo's
+*   iconen
