@@ -5,6 +5,12 @@ Voor Enrise moet er dus een pagina opniew moeten ontworpen die goed bij de huiss
 
 [Link naar het voorbeeld](https://info.enrise.com/longread-achter-de-schermen-van-een-app?_gl=1*19irve2*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDk4MzQ0Ny4xMC4xLjE3MDQ5ODM0NjQuNDMuMC4w)
 
+## Wat valt je op aan de huidige pagina?
+* Het past niet zo goed bij de huisstijl van Enrise
+  * Hieronder zie je de twee websites naast elkaar. De "whitepaper download page" die ik opnieuw ga vormgeven staat links. De originele site van Enrise staat rechts.
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/7b15017b-33e3-4644-9a5b-8082db7501af)
+
 
 # Mobile first
 Tijdens het bouwen van een ontwerp kan je verschillende manieren gebruiken om een ontwerp goed te organiseren. 
