@@ -150,3 +150,8 @@ main {
 }
 ```
 
+
+
+
+## Gerbuik een media-query voor een breakpoint
+
