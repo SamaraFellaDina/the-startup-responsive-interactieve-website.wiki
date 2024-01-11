@@ -14,6 +14,7 @@ Voor Enrise moet er dus een pagina opniew moeten ontworpen die goed bij de huiss
 * Verschil in: 
   * Typografie
   * Kleurgebruik
+  * Headers
 
 
 # Mobile first
