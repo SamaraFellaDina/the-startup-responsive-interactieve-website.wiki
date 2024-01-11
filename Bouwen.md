@@ -74,7 +74,62 @@ Ikzelf had de kleuren van Enrise in de `:root` geimplenmenteert van het project
 ```
 
 #### @Font-face invoegen
+Natuurlijk is het belangrijk om de juiste fonts in te voegen. Het valt me verder op de Enrise in hun eigen site een ander gedrag heeft bij het gebrui van typografie wanneer je die vergelijking ziet, daarom wil ik dat in dit ontwerp meenemen. 
+```css
+@font-face {
+    font-family: "DM Sans";
+    src: 
+    url('/assets/fonts/DMSans/DMSans_24pt-Regular.ttf')format('truetype');
+}
+
+@font-face {
+    font-family: "Crimson text";
+    src: 
+    url('/assets/fonts/CrimsonText/CrimsonText-Regular.ttf')format('truetype');
+}
+
+```
+
 #### Form invoegen
+Ik heb ook een form ingevoegd, aangezien je straks alle de essentiele info moet kunnen invoegen.
+
+
+```html
+        <section class="download-form">
+            <div>
+                <h2>Download de longread</h2>
+
+                 <form>
+                    <ul>
+                        <li>
+                            <label for="email">E-mail
+                                <input type="email">
+                            </label>
+                            <br>
+                        </li>
+                        
+                        <li>
+                            <label for="pnumber">Telefoonnummer
+                                <input type="number">
+                            </label>
+                            <br>
+                        </li>
+
+                        <li>
+                            <label for="work-function">Wat is je functie?
+                                <input type="text">
+                            </label>    
+                            <br>
+                        </li>
+                    </ul>
+                </form>
+                <div>
+                    <button>Download longread</button>
+                    <button class="privacy">Privacybeleid</button>
+                </div> 
+            </div>
+        </section>
+```
 #### Ontwerp
 
 Uiteindelijk heb ik de gehele pagina opgemaakt. 
