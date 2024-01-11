@@ -1,3 +1,11 @@
+# Welke pagina ga je redesignen?
+Voor Enrise moet er dus een pagina opniew moeten ontworpen die goed bij de huisstijl past van het bedrijf. Ik heb voor deze opdracht het onderstaande voorbeeld genomen: 
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a3988871-e9cd-4e2f-8507-f688a5167724)
+
+[Link naar het voorbeeld](https://info.enrise.com/longread-achter-de-schermen-van-een-app?_gl=1*19irve2*_ga*NDMxMTQyMDY3LjE3MDQ3MDkxMzI.*_ga_2W48PXQEV3*MTcwNDk4MzQ0Ny4xMC4xLjE3MDQ5ODM0NjQuNDMuMC4w)
+
+
 # Mobile first
 Tijdens het bouwen van een ontwerp kan je verschillende manieren gebruiken om een ontwerp goed te organiseren. 
 
