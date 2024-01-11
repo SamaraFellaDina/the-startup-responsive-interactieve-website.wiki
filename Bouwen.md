@@ -72,3 +72,26 @@ Ikzelf had de kleuren van Enrise in de `:root` geimplenmenteert van het project
     --gray-regular:#75787B;
     --gray-dark:#53565A;
 ```
+
+#### @Font-face invoegen
+#### Form invoegen
+#### Ontwerp
+
+Uiteindelijk heb ik de gehele pagina opgemaakt. 
+
+![image](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/e10029ab-22f3-4791-a254-a86811973286)
+
+##### Hoe heb je het grid opgemaakt?
+Ik heb gemaakt van flex-box en daardoor de opmaak gemaakt.
+
+```css
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+    flex-wrap: nowrap;
+    gap: 2em;
+
+}
+```
+
