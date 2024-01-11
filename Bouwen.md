@@ -60,3 +60,15 @@ Ik had gekeken naar het voorbeeld van FDND, deze zag er als volgt uit:
    --shadow: .3rem;
    --border: .15rem;
 ```
+
+Ikzelf had de kleuren van Enrise in de `:root` geimplenmenteert van het project
+
+```css
+    --primairy-yellow: #F2A900;
+    --primairy-light-yellow:#FDF2D9;
+    --primairy-black: #000;
+
+    --gray-light: #C8C9C7;
+    --gray-regular:#75787B;
+    --gray-dark:#53565A;
+```
