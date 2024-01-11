@@ -41,3 +41,22 @@ Waardoor het ontwerp er eerst zo uit zag:
   *   fonts
   *   logo's
   *   iconen
+
+#### Importeren van de fonts
+
+#### root goed invoegen
+Ik had gekeken naar het voorbeeld van FDND, deze zag er als volgt uit:
+
+```css
+   --white: #fff;
+   --blueberry: #050542;
+   --turquoise: #66e5bf;
+   --lavender: #a675f5;
+   --attention: #050542;
+   --attention-background: #05054233;
+   --call-to-action: #fffc86;
+   --rounded: .4rem;
+   --pilled: 1.4rem;
+   --shadow: .3rem;
+   --border: .15rem;
+```
