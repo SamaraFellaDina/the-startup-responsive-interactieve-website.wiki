@@ -1,9 +1,11 @@
 # In kaart brengen van jou ontwikkelingen
 Ik ga kijken naar mijn eigen vooruitgang en zien hoe ver ik ben gekomen. Daarnaast ga ik kijken wat ik allemaal met de indicatoren heb gedaan om zover te komen. 
 
-## 1. Plak post-its met alle methoden en technieken die jullie hebben gebruikt op de fases van de dev-lifecycle
+## 1. Plak post-its met alle methoden en technieken
+Plak post-its met alle methoden en technieken die jullie hebben gebruikt op de fases van de dev-lifecycle
 
-## 2. Bespreek in gorepjes welke gedragsindicatoren de verschillende methoden en technieken horen en noteer dit bij de post-its
+## 2. Bespreek in gorepjes welke gedragsindicatoren
+Bespreek in gorepjes welke gedragsindicatoren de verschillende methoden en technieken horen en noteer dit bij de post-its
 
 ## 3. Vergelijk de methoden en technieken met jou Portflow
 Bekijk alle gedragsindicatoren met de bewijslast en feedback uit sprint 4 & 5, en bedenk wat jij nog kan verbeteren in relatie tot het leerresultaat van semester 1.
