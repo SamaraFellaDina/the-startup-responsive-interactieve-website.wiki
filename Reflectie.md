@@ -7,6 +7,8 @@ Ik ga kijken naar mijn eigen vooruitgang en zien hoe ver ik ben gekomen. Daarnaa
 ## 1. Plak post-its met alle methoden en technieken
 Plak post-its met alle methoden en technieken die jullie hebben gebruikt op de fases van de dev-lifecycle.
 
+Samen met de klas hebben we verschillende onderwerpen opgeschreven die worden behandeld in de DLC (en erbuiten als de we<3web). Deze post-its hebben we opgehangen op een plek waarvan wij denken waar hij het beste past in de DLC. 
+
 
 
 ## 2. Bespreek in gorepjes welke gedragsindicatoren
