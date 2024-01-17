@@ -110,6 +110,8 @@ Ik heb naar mijn feedback gekeken van dit huidige semester en het volgende valt 
   * Hiervoor heb ik al een aardige bewijslast, aangezien ik voor elk project een duidelijke documentatie van de DLC bijhou. 
 * **1.1.2**: Is al aardig goed je kan er nog meer aan werken door voor sprint 6 een bewijslast aan te leveren. Vergeet dan niet de feedback mee te nemen van de vorige bewijslasten. 
 * **1.1.3**: Heeft al goede feedback, maar je zou hiervoor nog een keer een user test kunnen doen eventueel. 
+* Wordt bij retrospect gedaan
+
 * **1.2.2**: Hiervoor zou je nog een keer bewijslast kunnen aanleveren door middel van de feedback op een goede manier te behandelen van de opdrachtgever. 
 * **1.2.3**: Hier staat nog niks, zorg ervoor dat je hiervoor een bewijslast inlevert
   * Wat kan je het best aanleveren?
