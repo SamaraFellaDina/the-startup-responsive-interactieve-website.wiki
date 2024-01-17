@@ -10,13 +10,37 @@ Plak post-its met alle methoden en technieken die jullie hebben gebruikt op de f
 Samen met de klas hebben we verschillende onderwerpen opgeschreven die worden behandeld in de DLC (en erbuiten als de we<3web). Deze post-its hebben we opgehangen op een plek waarvan wij denken waar hij het beste past in de DLC. 
 
 
+![WhatsApp Image 2024-01-08 at 10 36 44_1e387955](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/3e5ab50f-264f-40b8-8bc6-34aa0b899bde)
+
+
 
 ## 2. Bespreek in gorepjes welke gedragsindicatoren
 Bespreek in gorepjes welke gedragsindicatoren de verschillende methoden en technieken horen en noteer dit bij de post-its
 
+![IMG_1551](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/65f8fdef-e4b3-404c-ac0b-9500c926638d)
 
+Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicatoren kunnen horen. Hieronder zal ik ze nog een keer duidelijk nomeren (aangezien ze op de foto's nogal onduidelijk zijn). Hieronder zie je ze per onderdeel
 
-Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicatoren kunnen horen. Hieronder zal ik ze nog een keer duidelijk nomeren (aangezien ze op de foto's nogal onduidelijk zijn). 
+### Analyse
+
+![IMG_1553](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a831e6ff-db20-469f-aa88-b62314c89c39)
+
+### Ontwerpen
+
+![IMG_1554](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/2d46feef-b7c9-4aa6-a739-f1bb87c3d1e9)
+
+### Bouwen
+
+![IMG_1555](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/b1343441-ec33-4c3e-bf20-8a90cb3c84aa)
+
+### Implenmenteren 
+
+![IMG_1556](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/6d3c0527-e2c4-4bbd-9f86-cb20f13ec8d3)
+
+### Testen
+
+![IMG_1552](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/b9606f52-ca75-4770-b82c-981fde13ea1e)
+
 
 ## 3. Vergelijk de methoden en technieken met jou Portflow
 Bekijk alle gedragsindicatoren met de bewijslast en feedback uit sprint 4 & 5, en bedenk wat jij nog kan verbeteren in relatie tot het leerresultaat van semester 1.
