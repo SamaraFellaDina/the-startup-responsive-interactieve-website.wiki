@@ -25,8 +25,18 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
 
 ![IMG_1553](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a831e6ff-db20-469f-aa88-b62314c89c39)
 
-Briefing/debriefing
-  * 1.4.1
+* Briefing/debriefing
+ * 1.4.1
+ * 1.3.1
+* Kampvuur sessie
+  * 1.2.1
+  * 1.5.3
+  * 1.2.2
+* Project board
+  * 1.2.1
+* Userstories
+  * 1.1.3
+
 
 
 ### Ontwerpen
