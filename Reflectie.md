@@ -73,22 +73,35 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
 * Custom properties
   * 1.1.2
   * 1.4.3
-
 * Toegankelijkheid
   * 1.4.3
 * Semantiek
   * 1.1.2
-
 * Mobile first
   * 1.1.2
+
 ### Implenmenteren 
 
 ![IMG_1556](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/6d3c0527-e2c4-4bbd-9f86-cb20f13ec8d3)
+
+
 
 ### Testen
 
 ![IMG_1552](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/b9606f52-ca75-4770-b82c-981fde13ea1e)
 
+* Lighthouse test
+  * 1.1.3
+* User test
+  * 1.3.1
+  * 1.1.3
+* Feedback
+  * 1.3.1
+* WCAG test
+  * 1.1.3
+  * 1.3.1
+
 
 ## 3. Vergelijk de methoden en technieken met jou Portflow
 Bekijk alle gedragsindicatoren met de bewijslast en feedback uit sprint 4 & 5, en bedenk wat jij nog kan verbeteren in relatie tot het leerresultaat van semester 1.
+
