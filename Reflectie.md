@@ -115,6 +115,7 @@ Ik heb naar mijn feedback gekeken van dit huidige semester en het volgende valt 
 * **1.2.2**: Hiervoor zou je nog een keer bewijslast kunnen aanleveren door middel van de feedback op een goede manier te behandelen van de opdrachtgever. 
 * **1.2.3**: Hier staat nog niks, zorg ervoor dat je hiervoor een bewijslast inlevert
   * Wat kan je het best aanleveren?
+  * D.m.v te laten zien dat je positieve en respectvolle feedback geeft aan je teamgenoten. Denk aan issues!
 * **1.3.1**: Hebt er al feedback op, maar je kan meer bewijslast aanleveren d.m.v je projectboard te weergeven
 * **1.3.2**: Heb hier al feedback op, kan nog kijken of je hier nog wat bewijslast voor kan maken. 
 * **1.3.3**: Geen bewijslast voor sprint 4 t/m 6, hiervoor kan je bewijslast aanleveren. 
