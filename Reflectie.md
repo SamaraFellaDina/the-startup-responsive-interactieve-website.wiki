@@ -36,6 +36,8 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
   * 1.2.1
 * Userstories
   * 1.1.3
+* Interface Inventory
+  * 1.4.1
 
 
 
@@ -43,10 +45,42 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
 
 ![IMG_1554](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/2d46feef-b7c9-4aa6-a739-f1bb87c3d1e9)
 
+* Code conventies
+  * 1.1.2
+* wireflows 
+  * 1.4.2
+* Responsive Design
+  * 1.4.2
+* Living styleguide 
+  * 1.1.1
+* Figma
+  * 1.4.2
+* lofi- & hifi-schetsen
+  * 1.4.2
+* Breakdown schetsen
+  * 1.4.2
+
+
 ### Bouwen
 
 ![IMG_1555](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/b1343441-ec33-4c3e-bf20-8a90cb3c84aa)
 
+* Css grid `@media`
+  * 1.4.1
+  * 1.1.2
+* JS (3 stappenplan)
+  * 1.4.3
+* Custom properties
+  * 1.1.2
+  * 1.4.3
+
+* Toegankelijkheid
+  * 1.4.3
+* Semantiek
+  * 1.1.2
+
+* Mobile first
+  * 1.1.2
 ### Implenmenteren 
 
 ![IMG_1556](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/6d3c0527-e2c4-4bbd-9f86-cb20f13ec8d3)
