@@ -105,3 +105,14 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
 ## 3. Vergelijk de methoden en technieken met jou Portflow
 Bekijk alle gedragsindicatoren met de bewijslast en feedback uit sprint 4 & 5, en bedenk wat jij nog kan verbeteren in relatie tot het leerresultaat van semester 1.
 
+
+### Wat was mijn feedback van de midterm?
+Het is wel belangrijk om te kijken waar ik me deze periode op moest focussen wil ik progressie maken. Wat was de feedback van de vorige keer? 
+
+#### feedback midterm
+
+_Goed gedaan! Ga zo door...
+
+Samenwerken doe je supergoed! Probeer net zo goed te worden in code en zorg dat je daar tijd voor vrij maakt.
+
+Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer eens niet de lead te nemen en anderen hierin te adviseren/ coachen._
