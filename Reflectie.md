@@ -134,3 +134,17 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
 
 
 Deze periode heb ik dus meer moeten verdiepen wil ik een goede vooruitgang maken. 
+
+#### Reflectie
+Ook heb ik een reflectie geschreven samen met een docent:
+
+Super uitgebreid document. We hebben samen even drie punten eruit gepakt een concrete plannen bedacht:
+
+1. Structuur in CSS
+Plan: meer kijken naar css nesting, leervragen maken en in de wiki zetten, artikelen vinden en in de wiki zetten
+
+2. Meer focus op coderen 
+Plan: minder ontwerpen, meer coderen. We love web website maken
+
+3. DOD's goed checken
+Plan: DOD's als cards op het projectboard
