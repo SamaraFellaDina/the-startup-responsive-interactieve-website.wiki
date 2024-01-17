@@ -111,8 +111,11 @@ Het is wel belangrijk om te kijken waar ik me deze periode op moest focussen wil
 
 #### feedback midterm
 
-_Goed gedaan! Ga zo door...
+_Goed gedaan! Ga zo door..._
 
-Samenwerken doe je supergoed! Probeer net zo goed te worden in code en zorg dat je daar tijd voor vrij maakt.
+_Samenwerken doe je supergoed! Probeer net zo goed te worden in code en zorg dat je daar tijd voor vrij maakt._
 
-Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer eens niet de lead te nemen en anderen hierin te adviseren/ coachen._
+_Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer eens niet de lead te nemen en anderen hierin te adviseren/ coachen._
+
+
+Deze periode heb ik dus meer moeten verdiepen wil ik een goede vooruitgang maken. 
