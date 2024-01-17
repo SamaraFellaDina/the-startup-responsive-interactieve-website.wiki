@@ -105,6 +105,17 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
 ## 3. Vergelijk de methoden en technieken met jou Portflow
 Bekijk alle gedragsindicatoren met de bewijslast en feedback uit sprint 4 & 5, en bedenk wat jij nog kan verbeteren in relatie tot het leerresultaat van semester 1.
 
+Ik heb naar mijn feedback gekeken van dit huidige semester en het volgende valt mij op:
+* **1.1.1**: Tussen sprint 4 & 6 is deze niet meer behandeld, dus daar wil ik verder aan werken. 
+  * Hiervoor heb ik al een aardige bewijslast, aangezien ik voor elk project een duidelijke documentatie van de DLC bijhou. 
+* **1.1.2**: Is al aardig goed je kan er nog meer aan werken door voor sprint 6 een bewijslast aan te leveren. Vergeet dan niet de feedback mee te nemen van de vorige bewijslasten. 
+* **1.1.3**: Heeft al goede feedback, maar je zou hiervoor nog een keer een user test kunnen doen eventueel. 
+* **1.2.2**: Hiervoor zou je nog een keer bewijslast kunnen aanleveren door middel van de feedback op een goede manier te behandelen van de opdrachtgever. 
+* **1.2.3**: Hier staat nog niks, zorg ervoor dat je hiervoor een bewijslast inlevert
+  * Wat kan je het best aanleveren?
+* **1.3.1**: Hebt er al feedback op, maar je kan meer bewijslast aanleveren d.m.v je projectboard te weergeven
+* **
+
 
 ### Wat was mijn feedback van de midterm?
 Het is wel belangrijk om te kijken waar ik me deze periode op moest focussen wil ik progressie maken. Wat was de feedback van de vorige keer? 
