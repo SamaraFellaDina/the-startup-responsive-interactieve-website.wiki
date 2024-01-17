@@ -25,6 +25,10 @@ Uiteindelijk hebben we met de klas besproken welke onderwerpen bij welke indicat
 
 ![IMG_1553](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a831e6ff-db20-469f-aa88-b62314c89c39)
 
+Briefing/debriefing
+  * 1.4.1
+
+
 ### Ontwerpen
 
 ![IMG_1554](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/2d46feef-b7c9-4aa6-a739-f1bb87c3d1e9)
