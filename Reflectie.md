@@ -114,7 +114,11 @@ Ik heb naar mijn feedback gekeken van dit huidige semester en het volgende valt 
 * **1.2.3**: Hier staat nog niks, zorg ervoor dat je hiervoor een bewijslast inlevert
   * Wat kan je het best aanleveren?
 * **1.3.1**: Hebt er al feedback op, maar je kan meer bewijslast aanleveren d.m.v je projectboard te weergeven
-* **
+* **1.3.2**: Heb hier al feedback op, kan nog kijken of je hier nog wat bewijslast voor kan maken. 
+* **1.3.3**: Geen bewijslast voor sprint 4 t/m 6, hiervoor kan je bewijslast aanleveren. 
+* **1.5.1**: We love web website afmaken en alle informatie in verwerken. 
+*  **1.5.2**: Feedback gekregen hiervoor, kan eventueel meer aanleveren. 
+* **1.5.3**: Bewijslast aanleveren hiervoor. Eventueel dit verslag?
 
 
 ### Wat was mijn feedback van de midterm?
