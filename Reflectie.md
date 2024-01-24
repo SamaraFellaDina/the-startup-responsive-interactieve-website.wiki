@@ -151,3 +151,6 @@ Plan: minder ontwerpen, meer coderen. We love web website maken
 
 3. DOD's goed checken
 Plan: DOD's als cards op het projectboard
+
+
+# Wiki documentatie. 
