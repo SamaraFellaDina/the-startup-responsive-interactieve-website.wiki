@@ -154,3 +154,6 @@ Plan: DOD's als cards op het projectboard
 
 
 # Wiki documentatie. 
+
+![IMG_1639](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/assets/144009778/a6e13abe-1862-4f17-a404-7511725031ce)
+
